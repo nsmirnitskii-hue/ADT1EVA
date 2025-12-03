@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "831573708577",
+    "project_id": "examenev1nikolaismirnitskii",
+    "storage_bucket": "examenev1nikolaismirnitskii.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:831573708577:android:99f864df9431a7c7d0b860",
+        "android_client_info": {
+          "package_name": "com.example.adt1eval"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAO2eFL6viZf0HOsn7xEVfdCkwIdiYUFZI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
